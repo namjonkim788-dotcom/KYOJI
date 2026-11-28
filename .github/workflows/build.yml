@@ -20,6 +20,8 @@ jobs:
           java-version: '17'
 
       - name: Install Android SDK
+        env:
+          ANDROID_HOME: /usr/local/lib/android/sdk
         run: |
           yes | sdkmanager --licenses || true
           sdkmanager "platforms;android-35" "build-tools;35.0.0"
